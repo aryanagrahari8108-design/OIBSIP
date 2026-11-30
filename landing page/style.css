@@ -1,0 +1,354 @@
+
+/* =========================
+   BASIC RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F5F0;
+    color: #29231F;
+    line-height: 1.6;
+    cursor: default;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #F8F5F0;
+}
+
+.navbar {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    gap: 20px;
+}
+
+.logo,
+.footer-logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #29231F;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a,
+.footer-links a {
+    color: #29231F;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.footer-links a:hover {
+    color: #A66F63;
+}
+
+.nav-button,
+.primary-button {
+    display: inline-block;
+    background-color: #29231F;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+    background-color: #78836B;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 70px 8%;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.eyebrow {
+    color: #A66F63;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.1;
+    margin-bottom: 22px;
+}
+
+.hero-description {
+    max-width: 450px;
+    color: #746D67;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about {
+    padding: 90px 8%;
+    background-color: #E8CFC8;
+    text-align: center;
+}
+
+.section-heading {
+    max-width: 650px;
+    margin: auto;
+}
+
+.section-heading h2,
+.section-title h2,
+.cta h2 {
+    font-size: 36px;
+    margin-bottom: 18px;
+}
+
+.section-heading p:last-child {
+    color: #62534E;
+}
+
+/* =========================
+   FEATURES SECTION
+========================= */
+
+.features {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.section-title {
+    margin-bottom: 45px;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 40px 25px;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+}
+
+.feature-icon {
+    font-size: 35px;
+    color: #A66F63;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    font-size: 14px;
+    color: #746D67;
+}
+
+/* =========================
+   CALL TO ACTION
+========================= */
+
+.cta {
+    text-align: center;
+    background-color: #78836B;
+    color: white;
+    padding: 75px 20px;
+}
+
+.cta .eyebrow {
+    color: #F8E4D8;
+}
+
+.cta .primary-button {
+    background-color: #F8F5F0;
+    color: #29231F;
+    margin-top: 15px;
+}
+
+.cta .primary-button:hover {
+    background-color: #E8CFC8;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #29231F;
+    color: white;
+    padding: 45px 8% 20px;
+    text-align: center;
+}
+
+.footer-logo {
+    display: inline-block;
+    color: white;
+    margin-bottom: 8px;
+}
+
+footer p {
+    color: #D1C7C0;
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+}
+
+.copyright {
+    border-top: 1px solid #514943;
+    padding-top: 20px;
+}
+
+/* =========================
+   CURSOR SETTINGS
+========================= */
+
+/* Normal cursor on text and page content */
+body,
+h1, h2, h3, p, span, li,
+.feature-card,
+.section-heading,
+.section-title {
+    cursor: default;
+}
+
+/* Hand cursor on clickable elements */
+a,
+button {
+    cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 50px 6%;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        height: 320px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2,
+    .section-title h2,
+    .cta h2 {
+        font-size: 29px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
