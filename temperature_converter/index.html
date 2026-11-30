@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple temperature converter for Celsius, Fahrenheit and Kelvin.">
+  <title>Tempora — Temperature Converter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Tempora home"><span class="brand-mark">°</span> tempora</a>
+      <span class="top-note"><span class="live-dot"></span> INSTANT CONVERSION</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">A LITTLE SCIENCE, MADE SIMPLE</p>
+      <h1>Temperature,<br><span>translated.</span></h1>
+      <p class="intro-copy">Convert between Celsius, Fahrenheit and Kelvin in seconds. One value, three ways to read it.</p>
+    </section>
+
+    <section class="converter-card" aria-labelledby="converter-title">
+      <div class="card-heading">
+        <div>
+          <p class="section-kicker">THE CONVERTER</p>
+          <h2 id="converter-title">Enter a temperature</h2>
+        </div>
+        <div class="thermo-icon" aria-hidden="true">♨</div>
+      </div>
+
+      <form id="converter-form" novalidate>
+        <div class="field-grid">
+          <div class="field">
+            <label for="temperature">Temperature value</label>
+            <input id="temperature" name="temperature" type="number" step="any" inputmode="decimal" placeholder="e.g. 25" autocomplete="off" aria-describedby="input-error">
+            <small class="field-hint">Use a number, including decimals if needed.</small>
+          </div>
+          <div class="field">
+            <label for="unit">Input unit</label>
+            <div class="select-wrap">
+              <select id="unit" name="unit">
+                <option value="C">Celsius (°C)</option>
+                <option value="F">Fahrenheit (°F)</option>
+                <option value="K">Kelvin (K)</option>
+              </select>
+              <span class="select-arrow">⌄</span>
+            </div>
+            <small class="field-hint">Choose the unit of your value.</small>
+          </div>
+        </div>
+
+        <p id="input-error" class="error-message" role="alert" aria-live="polite"></p>
+        <button class="convert-button" type="submit">Convert temperature <span aria-hidden="true">→</span></button>
+      </form>
+
+      <div class="results-heading">
+        <span class="section-kicker">YOUR RESULTS</span>
+        <span class="results-caption">All units, at a glance</span>
+      </div>
+      <div class="results-grid" aria-live="polite" aria-atomic="true">
+        <article class="result-tile">
+          <div class="result-top"><span class="unit-symbol">°C</span><span class="unit-name">CELSIUS</span></div>
+          <p class="result-value" id="result-c">—<span> °C</span></p>
+          <p class="result-description">Metric scale</p>
+        </article>
+        <article class="result-tile featured">
+          <div class="result-top"><span class="unit-symbol">°F</span><span class="unit-name">FAHRENHEIT</span></div>
+          <p class="result-value" id="result-f">—<span> °F</span></p>
+          <p class="result-description">Common in the US</p>
+        </article>
+        <article class="result-tile">
+          <div class="result-top"><span class="unit-symbol">K</span><span class="unit-name">KELVIN</span></div>
+          <p class="result-value" id="result-k">—<span> K</span></p>
+          <p class="result-description">Scientific scale</p>
+        </article>
+      </div>
+      <p class="result-note" id="result-note">Your converted values will appear here.</p>
+    </section>
+
+    <section class="formula-strip">
+      <div><span class="formula-icon">∑</span></div>
+      <div>
+        <p class="section-kicker">GOOD TO KNOW</p>
+        <p>Absolute zero is <strong>0 K</strong> — the lowest possible temperature. Values below it are not physically valid.</p>
+      </div>
+    </section>
+
+    <footer><span>Built with HTML, CSS & JavaScript</span><span>Keep curious <b>✳</b></span></footer>
+  </main>
+</body>
+</html>
